@@ -8,7 +8,7 @@ const presentations = [
  {title:"Materi 6 - Aplikasi Matematika",description:"Penerapan konsep matematika untuk menyelesaikan berbagai permasalahan dalam kehidupan sehari-hari dan bidang teknologi.",file:"file:///Users/none/Downloads/Aplikasi%20Matematika%20(1).pdf"}
 ];
 const infographics = [
- {title:"Sistem Bilangan dan Aljabar",file:"file:///Users/none/Downloads/matematika11.jpeg"},
+ {title:"Sistem Bilangan dan Aljabar",file:"matematika11.jpeg"},
  {title:"Sistem Persamaan Linear",file:"file:///Users/none/Downloads/matematika10.jpeg"},{title:"Pangkat dan Akar",file:"file:///Users/none/Downloads/matematika9.jpeg"},{title:"Persamaan dan Pertidaksamaan",file:"file:///Users/none/Downloads/matematika8.jpeg"},
  {title:"Sistem Pertidaksamaan Linear",file:"file:///Users/none/Downloads/matematika12.jpeg"},{title:"Grafik Fungsi Linear dan Kuadrat",file:"file:///Users/none/Downloads/matematika7.jpeg"},{title:"Grafik Fungsi Ekspinen dan Logaritma",file:"file:///Users/none/Downloads/matematika6.jpeg"},
  {title:"Barisan dan Deret",file:"file:///Users/none/Downloads/matematika.jpeg"},{title:"Trigonometri dan Sistem Koordinat",file:"file:///Users/none/Downloads/matematika2.jpeg"},{title:"Matriks",file:"file:///Users/none/Downloads/matematika4.jpeg"},
