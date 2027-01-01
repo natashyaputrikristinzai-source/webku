@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Ruang Matematika — media pembelajaran digital">
+<title>Ruang Matematika | Belajar Jadi Menyenangkan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <a class="logo" href="#beranda"><span class="logo-icon">𝕹</span><span>NATASHYA <b>MATHSPACE</b></span></a>
+  <button class="menu-button" id="menuButton" aria-label="Buka navigasi">☰</button>
+  <nav id="navigation">
+    <a class="nav-link active" href="#beranda">Beranda</a><a class="nav-link" href="#media">Media Interaktif</a>
+    <a class="nav-link" href="#infografis">Infografis</a><a class="nav-link" href="#video">Video</a><a class="nav-link" href="#profil">Profil</a>
+  </nav>
+</header>
+<main>
+<section class="hero wrap" id="beranda">
+  <div class="hero-text"><span class="eyebrow">✦ MEDIA PEMBELAJARAN DIGITAL</span>
+    <h1>Matematika, lebih mudah dipahami <em>bersama.</em></h1>
+    <p>Jelajahi materi presentasi, infografis, dan video pembelajaran dalam satu ruang belajar yang menyenangkan.</p>
+    <div class="actions"><a class="button primary" href="#media">Mulai belajar <span>↗</span></a><a class="button secondary" href="#infografis">Lihat infografis</a></div>
+    <div class="hero-foot">♡ Belajar pelan-pelan, pahami satu konsep demi satu konsep.</div>
+  </div>
+  <div class="hero-visual"><div class="blob blob-one"></div><div class="blob blob-two"></div>
+    <div class="hero-note note-top">π <small>3,14159...</small></div>
+    <div class="hero-equation"><span>∑</span><b>Let's learn</b><small>MATHEMATICS</small></div>
+    <div class="hero-note note-bottom">x² + y² = z²</div><span class="star star-a">✦</span><span class="star star-b">✧</span>
+  </div>
+</section>
+<section class="stats wrap"><div><b>06</b><span>Materi interaktif</span></div><div><b>13</b><span>Infografis</span></div><div><b>∞</b><span>Kesempatan belajar</span></div></section>
+
+<section class="section wrap" id="media">
+  <div class="section-head"><div><span class="eyebrow">BELAJAR SESUAI TOPIK</span><h2>Media Interaktif</h2><p>Presentasi yang berisi seputar materi kuliah.</p></div><span class="count">06 MATERI</span></div>
+  <div class="presentation-grid" id="presentationGrid"></div>
+  <p class="hint">Materi bisa di unduh dan siap untuk dipelajari</p>
+</section>
+
+<section class="pink-band" id="infografis"><div class="wrap section">
+  <div class="section-head"><div><span class="eyebrow">BELAJAR LEWAT VISUAL</span><h2>Galeri Infografis</h2><p>Rangkuman konsep matematika dalam tampilan visual.</p></div><span class="count">13 GAMBAR</span></div>
+  <div class="infographic-grid" id="infographicGrid"></div>
+  <p class="hint">Klik gambar untuk memperbesar.</p>
+</div></section>
+
+<section class="section wrap" id="video">
+  <div class="section-head"><div><span class="eyebrow">TONTON DAN PAHAMI</span><h2>Video Pembelajaran</h2><p>Tempat untuk menampilkan video penjelasan materi.</p></div></div>
+  <div class="video-box"><div class="play">▶</div><div><h3>Video pembelajaran</h3><p>Area video siap diisi. Kamu bisa menambahkan tautan YouTube melalui pengaturan di <code>script.js</code>.</p></div></div>
+</section>
+
+<section class="profile-area" id="profil"><div class="wrap profile-layout">
+  <div class="profile-heading"><span class="eyebrow">KENALAN DENGAN PEMBUAT</span><h2>Profil Mahasiswa</h2><p>Informasi singkat pembuat media pembelajaran ini.</p></div>
+  <article class="profile-card">
+    <div class="profile-photo-wrap"><img src="assets/profile/natashya-profile.jpg" alt="Foto profil Natashya Putri Kristin Zai"></div>
+    <div class="profile-info"><span class="profile-label">MAHASISWA</span><h3>Natashya Putri Kristin Zai</h3>
+      <div class="profile-detail"><span>⌑</span><div><small>NIM</small><b>262301051</b></div></div>
+      <div class="profile-detail"><span>▤</span><div><small>Program Studi</small><b>Teknologi Informasi</b></div></div>
+      <div class="profile-detail"><span>✎</span><div><small>Mata Kuliah</small><b>Matematika</b></div></div>
+      <div class="profile-detail"><span>⌂</span><div><small>Kelas</small><b>TIF B 1</b></div></div>
+    </div>
+  </article>
+</div></section>
+</main>
+<footer><span>© <span id="year"></span> Ruang Matematika</span><span>Belajar • Memahami • Berkembang</span></footer>
+<div class="lightbox" id="lightbox" aria-hidden="true"><button id="closeLightbox" aria-label="Tutup">×</button><img id="lightboxImage" alt="Infografis diperbesar"><p id="lightboxCaption"></p></div>
+<script src="script.js"></script>
+</body></html>
