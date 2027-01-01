@@ -1,6 +1,6 @@
 // EDIT MATERI DAN INFOGRAFIS DI BAGIAN INI
 const presentations = [
- {title:"Materi 1 — Baris dan deret",description:"Pengertian barisan dan deret, pola bilangan, barisan aritmetika dan geometri, serta perhitungan jumlah suku.",file:"file:///Users/none/Downloads/Barisan%20dan%20Deret%20(1).pdf"},
+ {title:"Materi 1 — Baris dan deret",description:"Pengertian barisan dan deret, pola bilangan, barisan aritmetika dan geometri, serta perhitungan jumlah suku.",file:"file:Barisan dan Deret (1).pdf"},
  {title:"Materi 2 - Trigonometri dan Sistem Koordinat",description:"Konsep dasar trigonometri, perbandingan sudut, identitas trigonometri, serta pengenalan sistem koordinat Kartesius.",file:"file:///Users/none/Downloads/Trigonometri%20dan%20Sistem%20Koordinat.pdf"},
  {title:"Materi 3 - Matriks",description:"Pengertian matriks, jenis-jenis matriks, operasi penjumlahan dan perkalian, determinan, serta invers matriks.",file:"file:///Users/none/Downloads/Matriks.pdf"},
  {title:"Materi 4 - Logika Matematika",description:"Pernyataan, kata hubung logika, kuantor, dan penarikan kesimpulan.",file:"file:///Users/none/Downloads/Logika%20Matematika.pdf"},
